@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow | Personal Productivity</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Application -->
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>FocusFlow</h1>
+            <p id="currentDate"></p>
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Welcome back! 👋</h2>
+            <p>Small steps every day lead to big achievements.</p>
+        </section>
+
+        <!-- Progress Section -->
+        <section class="progress-section">
+            <h2>Today's Progress</h2>
+
+            <div class="progress-info">
+                <span id="completedCount">0 completed</span>
+                <span id="progressPercentage">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </section>
+
+        <!-- Add Task Section -->
+        <section class="task-input-section">
+            <h2>Add a New Task</h2>
+
+            <form id="taskForm">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you want to accomplish?"
+                    required
+                >
+
+                <select id="taskPriority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium" selected>Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <button type="submit">+ Add Task</button>
+
+            </form>
+        </section>
+
+        <!-- Task List -->
+        <section class="task-list-section">
+            <h2>My Tasks</h2>
+
+            <div id="taskList">
+                <p id="emptyMessage">No tasks yet. Add your first task!</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,202 @@
+
+/* 1. General page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f1fb;
+    color: #292442;
+    padding: 35px 20px;
+}
+
+/* 2. Main container */
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* 3. Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #7254b5;
+    font-size: 32px;
+    letter-spacing: -1px;
+}
+
+header p {
+    color: #817a96;
+}
+
+/* 4. Welcome section */
+
+.welcome {
+    background: linear-gradient(135deg, #7756bd, #a58ae1);
+    color: white;
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    
+}
+
+.welcome h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    opacity: 0.9;
+}
+
+/* 5. Progress section */
+
+.progress-section,
+.task-input-section,
+.task-list-section {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 15px rgba(50, 40, 90, 0.05);
+}
+
+section h2 {
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #77708b;
+    font-size: 14px;
+}
+
+#progressPercentage {
+    color: #7756bd;
+    font-weight: bold;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #eee9f7;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background: #8968ce;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+/* 6. Task input */
+
+#taskForm {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#taskInput,
+#taskPriority {
+    padding: 12px;
+    border: 1px solid #ded8ed;
+    border-radius: 9px;
+    font-size: 14px;
+    outline: none;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 180px;
+}
+
+#taskInput:focus,
+#taskPriority:focus {
+    border-color: #8968ce;
+}
+
+button {
+    background: #7756bd;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #5f419e;
+}
+
+/* 7. Task list */
+
+#emptyMessage {
+    color: #9690a6;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Future task cards */
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #eeeaf5;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.task-item.completed {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+/* 8. Mobile responsiveness */
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    header {
+        align-items: flex-start;
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    #taskForm {
+        flex-direction: column;
+    }
+
+    #taskInput,
+    #taskPriority,
+    #taskForm button {
+        width: 100%;
+    }
+}
